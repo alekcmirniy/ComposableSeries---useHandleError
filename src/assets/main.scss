@@ -1,0 +1,63 @@
+@use './mixins' as mixins;
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+main,
+div,
+span,
+a,
+footer,
+header,
+dd,
+dt,
+dl,
+ol,
+ul,
+li,
+table,
+article,
+aside,
+span,
+form,
+th,
+tr,
+td,
+caption {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.default-button {
+    @include mixins.default-button-props();
+    width: 150px;
+    padding: 8px 10px;
+}
+
+.default-close-button {
+    @include mixins.default-button-props();
+    width: fit-content;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 0 4px;
+}
